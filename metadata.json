@@ -1,0 +1,6 @@
+{
+  "name": "MAHYAR ART — گالری و فروشگاه آثار نقاشی مهیار",
+  "description": "وب‌سایت رسمی و گالری اختصاصی آثار نقاشی مهیار؛ نمایشگاه رنگ روغن، سیاه‌قلم، طراحی چهره، منظره، مدرن و سفارش آثار هنری.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
